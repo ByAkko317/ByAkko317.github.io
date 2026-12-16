@@ -298,6 +298,41 @@
                         </ul>
                     </div>
                 </article>
+
+                <article class="featured">
+                    <div class="featured-body">
+                        <h3 data-i18n="f3.title">Tienda Gat Gros</h3>
+                        <p data-i18n="f3.desc">
+                            Tienda online para Gat Gros, una marca de indumentaria alternativa de Mendoza con diseños propios. Catálogo con talles y stock por variante, carrito, checkout en pasos con Mercado Pago, cuentas de cliente con cupones y un panel de administración con estadísticas de ventas.
+                        </p>
+                        <ul class="highlights">
+                            <li data-i18n="f3.h1">API en FastAPI con SQLAlchemy y migraciones con Alembic sobre PostgreSQL en Supabase, con Storage para las imágenes.</li>
+                            <li data-i18n="f3.h2">Pagos con Mercado Pago Checkout Pro y webhook validado con firma HMAC-SHA256.</li>
+                            <li data-i18n="f3.h3">Límite de intentos de inicio de sesión y datos de envío cifrados con Fernet hasta el despacho.</li>
+                            <li data-i18n="f3.h4">Mails automáticos de cupón de regreso y cumpleaños con la API de Gmail y una tarea diaria programada.</li>
+                        </ul>
+                        <ul class="tags" aria-label="Tecnologías" data-i18n-attr="aria-label:projects.tech">
+                            <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>Supabase</li><li>React</li><li>JavaScript</li><li>Tailwind CSS</li><li>Mercado Pago</li><li>Vercel</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://gatgros-ecommerce.vercel.app/" target="_blank" rel="noopener">
+                                <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                                <span data-i18n="projects.site">Ver sitio</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="endpoints" aria-label="Algunos endpoints de la API" data-i18n-attr="aria-label:projects.endpoints">
+                        <p class="endpoints-title">API</p>
+                        <ul>
+                            <li><span class="m m-get">GET</span> /api/products</li>
+                            <li><span class="m m-get">GET</span> /api/products/{slug}</li>
+                            <li><span class="m m-post">POST</span> /api/checkout</li>
+                            <li><span class="m m-post">POST</span> /api/webhooks/mercadopago</li>
+                            <li><span class="m m-get">GET</span> /api/admin/stats</li>
+                            <li><span class="m m-post">POST</span> /api/automation/daily</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
 
             <h3 class="subsection-title" data-i18n="projects.academic">Proyectos académicos</h3>
