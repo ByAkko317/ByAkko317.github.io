@@ -74,6 +74,7 @@ window.I18N = {
 
         "f2.title": "Hair salon appointments",
         "f2.desc": "Web system to book and manage appointments. Clients pick a service and a free slot and get a confirmation and reminder by email; the admin manages the full schedule with business metrics.",
+        "f2.origin": "It was the team's first project: unpaid work for a real client, meant to show what we could do. When the client stepped back from the proposal, I took the concept and finished it as my capstone project at university, adding the n8n automations and continuous integration with GitHub Actions.",
         "f2.h1": "FastAPI backend with SQLAlchemy 2, Alembic migrations and JWT authentication with two roles.",
         "f2.h2": "Scheduling rules validated on the server: no overlaps, within business hours and based on each service's duration.",
         "f2.h3": "n8n automations: confirmation, 24-hour reminder and cancellation notice.",
@@ -91,7 +92,7 @@ window.I18N = {
         "exp.e1.place": "Remote development team",
         "exp.e1.p1": "Backend development with Python and FastAPI (REST APIs and PostgreSQL data modeling) and React frontends as each project requires.",
         "exp.e1.p2": "Work in teams of 4 to 10 people, mentored by a developer with professional remote experience, using agile methodologies and Git.",
-        "exp.e1.p3": "Delivered the appointment system for a hair salon and currently working on a second system for a psychology practice.",
+        "exp.e1.p3": "Worked on the team's first project, an appointment system for a hair salon, and now develop a second system for a psychology practice.",
         "exp.edu.title": "Programming degree (Tecnicatura Universitaria en Programación)",
         "exp.edu.place": "Universidad Tecnológica Nacional, Mendoza. Coursework completed.",
         "exp.e2.date": "2020 – present",
